@@ -26,4 +26,12 @@
 
 ### Javascript
 
-### Typescript React Aligorithm Python Coding test
+### Typescript 
+
+### React 
+
+### Aligorithm 
+
+### Python 
+https://github.com/yunjaehyuk/Today-I-learned/wiki/python1
+### Coding test
