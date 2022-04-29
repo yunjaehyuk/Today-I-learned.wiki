@@ -2,13 +2,13 @@
 * [Today I learned](https://github.com/yunjaehyuk/Today-I-learned/wiki/Today-I-learned)
 
 ### WIKI
-* [Javascript](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript)
-* [Html & Css](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript%EC%82%AC%EC%9A%A9%EB%B2%95)
-
-* [Java](https://github.com/yunjaehyuk/Today-I-learned/wiki/java-2)
-* [Html & Css](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript%EC%82%AC%EC%9A%A9%EB%B2%95)
-
-* [Javascript](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-2)
-* [Html & Css](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript%EC%82%AC%EC%9A%A9%EB%B2%95)
-* [Javascript](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-2)
-* [Html & Css](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript%EC%82%AC%EC%9A%A9%EB%B2%95)
+* [Coding-tip-&-promblem-solving-note](https://github.com/yunjaehyuk/Today-I-learned/wiki/Coding-tip-&-promblem-solving-note)
+* [Seminar-&-Conference](https://github.com/yunjaehyuk/Today-I-learned/wiki/Seminar-&-Conference)
+* [Git](https://github.com/yunjaehyuk/Today-I-learned/wiki/Git)
+* [Github](https://github.com/yunjaehyuk/Today-I-learned/wiki/Github)
+* [Html & Css](https://github.com/yunjaehyuk/Today-I-learned/wiki/Html-&-Css)
+* [Javascript](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript)
+* [React](https://github.com/yunjaehyuk/Today-I-learned/wiki/React)
+* [Typescript](https://github.com/yunjaehyuk/Today-I-learned/wiki/Typescript)
+* [Aligorithm](https://github.com/yunjaehyuk/Today-I-learned/wiki/Aligorithm)
+* [Coding test](https://github.com/yunjaehyuk/Today-I-learned/wiki/Coding-test)
