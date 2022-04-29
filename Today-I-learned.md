@@ -33,5 +33,5 @@
 ### Aligorithm 
 
 ### Python 
-https://github.com/yunjaehyuk/Today-I-learned/wiki/python1
+[python1](https://github.com/yunjaehyuk/Today-I-learned/wiki/python1)
 ### Coding test
