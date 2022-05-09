@@ -37,5 +37,114 @@ Markdown은 텍스트 기반의 마크업언어로 2004년 존그루버에 의�
 ###### This is a H6
 </code></pre>
 
+## 2.2 BlockQuote
+이메일에서 사용하는 > 블럭인용문자를 이용한다.
+<pre><code>
+> This is a first blockqute.
+>	> This is a second blockqute.
+>	>	> This is a third blockqute.
+</code></pre>
+
+
+## 2.3 목록
+###순서 있는 목록(번호)
+순서있는 목록은 숫자와 점을 사용한다.
+1.첫번쨰
+2.두번쨰
+3.세번째
+## 순서없는 목록(글머리 기호: *, +, - 지원)
+<pre><code>* 빨강
+  * 녹색
+    * 파랑
+
++ 빨강
+  + 녹색
+    + 파랑
+
+- 빨강
+  - 녹색
+    - 파랑
+</code></pre>
+
+혼합해서 사용하는 것도 가능하다.
+
+<pre><code>
+* 1단계
+  - 2단계
+    + 3단계
+      + 4단계
+</code></pre>
+
+
+
+##2.4 코드
+
+4개의 공백 또는 하나의 탭으로 들여쓰기를 만나면 변환되기 시작하여 들여쓰지 않은 행을 만날때까지 변환이 계속된다.
+
+##2.41 코드블럭
+
+* <pre><code>{code}</code></pre>
+
+
+##2.5 수평선 <hr/>
+
+<pre><code>
+* * *
+
+***
+
+*****
+
+- - -
+
+---------------------------------------
+</code></pre>
+
+
+##2.6 링크
+* 참조링크
+
+<pre><code>
+[link keyword][id]
+[id]: URL "Optional Title here"
+//내부 링크
+
+Link: [Google][googlelink]
+
+[googlelink]: https://google.com "Go google"
+//외부 링크
+</code></pre>
+
+
+2.7 강조
+<pre><code>
+*single asterisks*
+_single underscores_
+**double asterisks**
+__double underscores__
+~~cancelline~~
+</code></pre>
+
+##2.8 이미지
+<pre><code>
+<img src="/path/to/img.jpg" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+<img src="/path/to/img.jpg" width="40%" height="30%" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
+</code></pre>
+
+
+##2.9 줄바꿈
+3칸 이상 띄워쓰기( )를 하면 줄이 바뀐다.
+
+
+
+
+
+
+
+
+출처
+웹사이트
+https://gist.github.com/ihoneymon/652be052a0727ad59601#%EA%B3%B5%ED%86%B5-%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-markdown-%EC%9E%91%EC%84%B1%EB%B2%95
+
 
 
