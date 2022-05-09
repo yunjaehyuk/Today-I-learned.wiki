@@ -1,1 +1,1 @@
-Javascript
+[Javascript 문법]
