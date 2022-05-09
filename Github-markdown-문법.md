@@ -88,7 +88,7 @@ Markdown은 텍스트 기반의 마크업언어로 2004년 존그루버에 의�
 * <pre><code>{code}</code></pre>
 
 
-##2.5 수평선 <hr/>
+## 2.5 수평선 <hr/>
 
 <pre><code>
 * * *
@@ -145,6 +145,9 @@ __double underscores__
 
 
 출처   
+
+
+
 웹사이트   
 https://gist.github.com/ihoneymon/652be052a0727ad59601#%EA%B3%B5%ED%86%B5-%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-markdown-%EC%9E%91%EC%84%B1%EB%B2%95
 
