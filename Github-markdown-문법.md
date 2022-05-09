@@ -102,7 +102,7 @@ Markdown은 텍스트 기반의 마크업언어로 2004년 존그루버에 의�
 
 * <pre><code>{code}</code></pre>
 
-
+   
 ## 2.5 수평선 <hr/>
 
 <pre><code>
@@ -125,7 +125,7 @@ Markdown은 텍스트 기반의 마크업언어로 2004년 존그루버에 의�
 - - -
 
 ---------------------------------------
-
+   
 ## 2.6 링크
 * 참조링크
 
@@ -139,7 +139,7 @@ Link: [Google][googlelink]
 [googlelink]: https://google.com "Go google"
 //외부 링크
 </code></pre>
-
+   
 
 ## 2.7 강조
 <pre><code>
@@ -154,15 +154,15 @@ _single underscores_
 **double asterisks**
 __double underscores__
 ~~cancelline~~
-
+   
 ## 2.8 이미지 
 
 img src="/path/to/img.jpg" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 img src="/path/to/img.jpg" width="40%" height="30%" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
-
+   
 ## 2.9 줄바꿈
 3칸 이상 띄워쓰기( )를 하면 줄이 바뀐다.
-
+   
 
 
 
