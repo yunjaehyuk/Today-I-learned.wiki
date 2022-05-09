@@ -38,7 +38,12 @@ Markdown은 텍스트 기반의 마크업언어로 2004년 존그루버에 의�
 ##### This is a H5
 ###### This is a H6
 </code></pre>
-
+# This is a H1
+## This is a H2
+### This is a H3
+#### This is a H4
+##### This is a H5
+###### This is a H6
 ## 2.2 BlockQuote
 이메일에서 사용하는 > 블럭인용문자를 이용한다.
 <pre><code>
@@ -67,7 +72,17 @@ Markdown은 텍스트 기반의 마크업언어로 2004년 존그루버에 의�
   - 녹색
     - 파랑
 </code></pre>
+* 빨강
+  * 녹색
+    * 파랑
 
++ 빨강
+  + 녹색
+    + 파랑
+
+- 빨강
+  - 녹색
+    - 파랑
 혼합해서 사용하는 것도 가능하다.
 
 <pre><code>
@@ -101,7 +116,15 @@ Markdown은 텍스트 기반의 마크업언어로 2004년 존그루버에 의�
 
 ---------------------------------------
 </code></pre>
+* * *
 
+***
+
+*****
+
+- - -
+
+---------------------------------------
 
 ## 2.6 링크
 * 참조링크
@@ -126,13 +149,16 @@ _single underscores_
 __double underscores__
 ~~cancelline~~
 </code></pre>
+*single asterisks*
+_single underscores_
+**double asterisks**
+__double underscores__
+~~cancelline~~
 
-## 2.8 이미지
-<pre><code>
-<img src="#" width="450px" height="300px" title="px(픽셀) 크기 설정" alt=""></img><br/>
-<img src="#" width="40%" height="30%" title="px(픽셀) 크기 설정" alt=""></img>
-</code></pre>
+## 2.8 이미지 
 
+img src="/path/to/img.jpg" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+img src="/path/to/img.jpg" width="40%" height="30%" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
 
 ## 2.9 줄바꿈
 3칸 이상 띄워쓰기( )를 하면 줄이 바뀐다.
