@@ -118,7 +118,7 @@ Link: [Google][googlelink]
 </code></pre>
 
 
-2.7 강조
+## 2.7 강조
 <pre><code>
 *single asterisks*
 _single underscores_
@@ -129,8 +129,8 @@ __double underscores__
 
 ## 2.8 이미지
 <pre><code>
-<img src="/path/to/img.jpg" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
-<img src="/path/to/img.jpg" width="40%" height="30%" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
+<img src="#" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+<img src="#" width="40%" height="30%" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
 </code></pre>
 
 
