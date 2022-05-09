@@ -129,8 +129,8 @@ __double underscores__
 
 ## 2.8 이미지
 <pre><code>
-<img src="#" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
-<img src="#" width="40%" height="30%" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
+<img src="#" width="450px" height="300px" title="px(픽셀) 크기 설정" alt=""></img><br/>
+<img src="#" width="40%" height="30%" title="px(픽셀) 크기 설정" alt=""></img>
 </code></pre>
 
 
