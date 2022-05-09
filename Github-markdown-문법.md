@@ -1,7 +1,9 @@
 
 
 # Github markdown 문법
-<hr/>
+
+
+
 ## 1. markdown에 관하여
 ### 1.1 markdown이란?
 
