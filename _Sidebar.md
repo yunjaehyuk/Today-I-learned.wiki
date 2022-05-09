@@ -11,4 +11,5 @@
 * [React](https://github.com/yunjaehyuk/Today-I-learned/wiki/React)
 * [Typescript](https://github.com/yunjaehyuk/Today-I-learned/wiki/Typescript)
 * [Aligorithm](https://github.com/yunjaehyuk/Today-I-learned/wiki/Aligorithm)
+* [Python](https://github.com/yunjaehyuk/Today-I-learned/wiki/Python)
 * [Coding test](https://github.com/yunjaehyuk/Today-I-learned/wiki/Coding-test)
