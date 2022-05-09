@@ -14,50 +14,28 @@
 
 ## 분류
 ### Coding tip & promblem-solving note
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+  
 ### Correct coding & mistake solve
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+   
 ### Seminar & Conference
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+  
 ### Github
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+  
 ### Git
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+[javascript 문법
+ 
 ### HTML & CSS
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+  
 ### Javascript
 
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 책](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+
 ### Typescript 
 
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+
 ### React 
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+ 
 ### Aligorithm 
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
+ 
 ### Python 
 [Python 코딩 무료 강의 (기본편) - 나도코딩](https://github.com/yunjaehyuk/Today-I-learned/wiki/Python-%EC%BD%94%EB%94%A9-%EB%AC%B4%EB%A3%8C-%EA%B0%95%EC%9D%98-(%EA%B8%B0%EB%B3%B8%ED%8E%B8)---%EB%82%98%EB%8F%84%EC%BD%94%EB%94%A9)
 ### Coding test
-[javascript 문법](https://github.com/yunjaehyuk/Today-I-learned/wiki/javascript-%EB%93%9C%EB%A6%BC%EC%BD%94%EB%94%A9)   
-[Javascript 알고리즘](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4)   
-[Javascript 모던 Deep dive](https://github.com/yunjaehyuk/Today-I-learned/wiki/Javascript-%EB%AA%A8%EB%8D%98-Deep-dive)   
