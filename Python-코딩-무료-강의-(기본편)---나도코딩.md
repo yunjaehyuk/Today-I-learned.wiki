@@ -8,7 +8,7 @@
    
 [Python 나도코딩(기본편) Part4](https://github.com/yunjaehyuk/Today-I-learned/wiki/Part2)   
       
-[Python 나도코딩(기본편) Part5](https://github.com/yunjaehyuk/Today-I-learned/wiki/Part2)      
+[Python 나도코딩(기본편) Part5](https://github.com/yunjaehyuk/Today-I-learned/wiki/Part5)      
 
 [Python 나도코딩(기본편) Part6](https://github.com/yunjaehyuk/Today-I-learned/wiki/Part2)   
    
