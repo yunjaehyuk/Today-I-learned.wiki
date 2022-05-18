@@ -1,4 +1,4 @@
-## [Python] in, not in 연산 설명
+## [Python] in, not in 연산
 
 in, not in 연산자는 데이터 안에 찾고자 하는 것이 있는지 없는지 확인하는 연산자입니다.
 
