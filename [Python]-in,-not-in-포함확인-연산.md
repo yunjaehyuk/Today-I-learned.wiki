@@ -6,10 +6,11 @@ in, not in 연산자는 데이터 안에 찾고자 하는 것이 있는지 없�
 
 **반대로 not in 연산자는 확인하고자 하는 데이터가 있으면 False, 없으면 True를 반환합니다.**
  
+`arr = ['a', 'b', 'c', 'd', 'e', 'f'] print(f"'a' in arr : {'a' in arr}")`
+
 
 
 
 
 ### 출처
 https://blockdmask.tistory.com/547 [개발자 지망생]
-https://blockdmask.tistory.com/547
