@@ -9,7 +9,7 @@ in, not in 연산자는 데이터 안에 찾고자 하는 것이 있는지 없�
 **예시**
  
 <pre><code>arr = ['a', 'b', 'c', 'd', 'e', 'f'] 
-print(f"'a' in arr : {'a' in arr}") # True </code></pre>
+print(f"'a' in arr : {'a' in arr}")      # 'a' in arr: True </code></pre>
 
 
 
